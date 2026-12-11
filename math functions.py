@@ -1,0 +1,10 @@
+import math
+num = float(input())
+print(math.floor(num))
+print(math.ceil(num))
+print(round(num))
+num = int(input())
+print(int(math.sqrt(num)))
+base = int(input())
+power = int(input())
+print(int(math.pow(base, power)))
